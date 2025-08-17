@@ -1,0 +1,4 @@
+WhatsApp Chat Export
+John • 01/07/2025 10:15 - John: Hey! This is a test.
+Jane • 01/07/2025 10:16 - Jane: Hi John! *Bold* _Italic_ ~Strike~
+John • 01/07/2025 10:17 - John: ```code block``` 
